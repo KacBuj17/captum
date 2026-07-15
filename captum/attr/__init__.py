@@ -50,6 +50,11 @@ from captum.attr._core.noise_tunnel import NoiseTunnel
 from captum.attr._core.occlusion import Occlusion
 from captum.attr._core.remote_provider import RemoteLLMProvider, VLLMProvider
 from captum.attr._core.saliency import Saliency
+from captum.attr._core.semantic_pullbacks import (
+    PullbackAscent,
+    register_surrogate,
+    SoftPullback,
+)
 from captum.attr._core.shapley_value import ShapleyValues, ShapleyValueSampling
 from captum.attr._models.base import (
     configure_interpretable_embedding_layer,
@@ -103,6 +108,9 @@ __all__ = [
     "GuidedBackprop",
     "Deconvolution",
     "GuidedGradCam",
+    "SoftPullback",
+    "PullbackAscent",
+    "register_surrogate",
     "FeatureAblation",
     "FeaturePermutation",
     "Occlusion",
