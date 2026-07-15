@@ -4,6 +4,8 @@ Attribution
 
     integrated_gradients
     saliency
+    soft_pullback
+    pullback_ascent
     deep_lift
     deep_lift_shap
     gradient_shap
